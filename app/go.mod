@@ -1,6 +1,6 @@
 module github.com/kmskuus/gohitrate
 
-go 1.27.2
+go 1.27
 
 require github.com/tsenart/vegeta/v12 v12.13.0
 
